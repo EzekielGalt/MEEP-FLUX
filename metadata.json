@@ -1,0 +1,6 @@
+{
+  "name": "Cluster Flux",
+  "description": "Audio-reactive neon chaos brain playground with multi-touch lightning storms, Taco Meteor Rain, procedural glitch synth SFX, live FFT frequency-band modulation, 4 live color palettes, and phone tilt physics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

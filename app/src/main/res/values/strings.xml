@@ -1,0 +1,83 @@
+<resources>
+    <string name="app_name">Cluster Flux</string>
+
+    <!-- HUD & Telemetry -->
+    <string name="hud_title_meep_core">CLUSTER FLUX</string>
+    <string name="hud_meep_scope">MEEP=FLUX</string>
+    <string name="hud_state_nominal">NOMINAL</string>
+    <string name="hud_state_overdrive">HYPER-MEEP</string>
+    <string name="hud_state_taco_rain">TACO RAIN!</string>
+    <string name="hud_state_mic_rave">MIC RAVE</string>
+    <string name="hud_escaped_format">OUT %1$d</string>
+    <string name="hud_chaos_format">CHAOS %1$.2f</string>
+    <string name="hud_flux_format">FLUX %1$+.2f</string>
+    <string name="hud_caught_format">CAUGHT %1$d</string>
+    <string name="hud_score_format">SCORE %1$d</string>
+    <string name="hud_combo_format">x%1$d</string>
+    <string name="hud_pool_format">POOL %1$.2f</string>
+    <string name="hud_tip_gestures">SLING YO-YO TO CATCH THOUGHTS  •  DRAG: BOLT STORM  •  TILT: SLOSH</string>
+
+    <!-- Thumb Chaos Deck Buttons -->
+    <string name="btn_hyper_meep">HYPER-MEEP</string>
+    <string name="btn_taco_rain">TACO RAIN!</string>
+    <string name="btn_add_taco">+TACO</string>
+    <string name="btn_trails">TRAILS</string>
+    <string name="btn_yoyo_whip">YO-YO</string>
+    <string name="btn_mic">MIC FFT</string>
+    <string name="btn_tilt">TILT</string>
+    <string name="btn_auto_yoyo">AUTO-YO</string>
+    <string name="btn_freeze">FREEZE</string>
+    <string name="btn_sfx_on">SFX ON</string>
+    <string name="btn_sfx_off">MUTED</string>
+
+    <!-- Freeze Overlay -->
+    <string name="freeze_title_format">CRAVING FREEZE // %1$s</string>
+    <string name="freeze_subtitle_format">%1$.2fs / %2$.2fs — TAP TO SHATTER</string>
+
+    <!-- Tuner Modal Sheet -->
+    <string name="tuner_sheet_title">AUDIO &amp; CHAOS TUNER</string>
+    <string name="tuner_section_palettes">LIVE COLOR PALETTE</string>
+    <string name="tuner_section_fft">MICROPHONE FREQUENCY BANDS</string>
+    <string name="tuner_section_physics">TILT PHYSICS &amp; GESTURES</string>
+    <string name="tuner_bass_label">BASS (20–250 Hz) → POOL SPLASH</string>
+    <string name="tuner_mid_label">MIDS (250–2k Hz) → MEEP=FLUX CHAOS</string>
+    <string name="tuner_treble_label">TREBLE (2k–8k Hz) → LIGHTNING FREQ</string>
+    <string name="tuner_tilt_label">PHONE TILT GRAVITY STRENGTH</string>
+    <string name="tuner_gain_format">%1$.2fx</string>
+    <string name="tuner_mic_inactive_hint">Tap MIC FFT on the deck to feed live music or voice into the frequency bands.</string>
+    <string name="tuner_gesture_1">• Tap or drag to sling the neon Yo-Yo and snag Escaped Thoughts for combo streaks!</string>
+    <string name="tuner_gesture_2">• Hit YO-YO on the deck to auto-whip the closest thought, or enable AUTO-YO for tricks.</string>
+    <string name="tuner_gesture_3">• Tap HYPER-MEEP + +TACO together (or TACO RAIN!) for a flaming taco barrage.</string>
+    <string name="tuner_gesture_4">• Tilt your phone left/right to slosh the Neon Fizz Pool and curve meteors.</string>
+
+    <!-- Palettes -->
+    <string name="palette_cyber_neon">Cyber Neon</string>
+    <string name="palette_toxic_acid">Toxic Acid</string>
+    <string name="palette_vaporwave">Vaporwave</string>
+    <string name="palette_crimson">Crimson</string>
+
+    <!-- Permissions & Accessibility -->
+    <string name="mic_permission_denied">Microphone permission denied. Touch, tilt, and glitch synth SFX remain fully active.</string>
+    <string name="cd_open_tuner">Open audio and chaos tuner</string>
+    <string name="cd_cycle_palette">Switch neon color palette</string>
+    <string name="cd_tuner_banner">Neon oscilloscope laboratory header artwork</string>
+    <string name="cd_close_tuner">Close tuner sheet</string>
+    <string name="cd_chaos_canvas">Interactive Cluster Flux chaos brain canvas</string>
+
+    <!-- Mode Switcher & Live /proc Terrarium -->
+    <string name="mode_brain">BRAIN</string>
+    <string name="mode_tank">TANK</string>
+    <string name="hud_cpu_format">CPU %1$.1f%%</string>
+    <string name="hud_ram_format">RAM %1$.0f%%</string>
+    <string name="hud_entities_format">LIVE %1$d</string>
+    <string name="hud_bonks_format">BONK %1$d</string>
+    <string name="hud_tip_tank">DRAG: FLING ENTITIES  •  TAP: INSPECT/TACO  •  YO-YO: HUNT CPU</string>
+    <string name="tank_source_badge">%1$s • %2$s</string>
+    <string name="tank_inspect_pid">PID %1$d  [%2$s]</string>
+    <string name="tank_inspect_tid">TID %1$d  [%2$s]</string>
+    <string name="tank_inspect_proc_metrics">CPU %1$.1f%%  •  %2$.1f MB  •  THR %3$d</string>
+    <string name="tank_inspect_thread_metrics">ACT %1$.0f%%  •  %2$.1f MB  •  PRIO %3$d</string>
+    <string name="cd_toggle_mode">Switch between Brain and Proc Tank terrarium mode</string>
+    <string name="cd_proc_terrarium_canvas">Interactive Linux proc neon terrarium canvas</string>
+    <string name="cd_close_inspector">Close entity inspector</string>
+</resources>
